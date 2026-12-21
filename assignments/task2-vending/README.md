@@ -27,8 +27,8 @@
 ---
 
 ## 🧱 HTML 구조 설계
-- 전체 페이지 컨테이너는 `div.page`
-- 실제 주요 콘텐츠 영역은 `main.layout` 사용
+- 전체 페이지 컨테이너는 `div.vm-page`
+- 실제 주요 콘텐츠 영역은 `main.vm-layout` 사용
 - 상품 목록은 의미적으로 적절한 `<ul>/<li>` 구조 사용
 - 접근성을 고려하여 `role="list"`, `role="listitem"` 적용
 
@@ -46,9 +46,18 @@
 ## 🎨 CSS 설계 포인트
 - `:root`에 CSS 변수를 정의하여 색상 및 테마 일관성 유지
 - Grid 레이아웃을 활용한 상품 카드 배치
-- 반응형을 고려한 기본 구조 설계
 - BEM(Block Element Modifier) 규칙을 기반으로 클래스 구성
 - 전역 클래스 충돌 방지를 위해 `vm-` prefix 사용
+
+### 화면 너비에 따른 배치
+
+[`index.html`](index.html)을 브라우저로 열고 창 너비를 조절해 보세요. [`style.css`](style.css)의 `@media (max-width: 900px)` 규칙이 세 영역의 열 수를 함께 바꿉니다.
+
+| 영역 | 900px 초과 | 900px 이하 |
+|---|---|---|
+| 전체 레이아웃 `.vm-layout` | 상품과 상태 패널을 좌우로 배치 | 상품 아래에 상태 패널 배치 |
+| 상품 6개 `.vm-grid` | 한 줄에 3개씩 2줄 | 한 줄에 2개씩 3줄 |
+| 판매 지표 `.vm-metrics` | 3열 | 1열 |
 
 ## ♿ 접근성 고려 사항
 - 시맨틱 태그(`<header>`, `<main>`, `<section>`, `<aside>`, `<footer>`) 활용
@@ -61,13 +70,11 @@
 - JavaScript는 사용하지 않았으며, **HTML/CSS만으로 작성되었습니다.**
 
 ## 📁 파일 구성
-task2-vending/  
-├─ index.html  
-└─ style.css
+- [index.html](index.html) · 상품과 상태 패널의 마크업
+- [style.css](style.css) · 스타일과 반응형 배치
 
 ## 🔗 결과물 링크
-- GitHub Pages  
-  https://cxo-ca.github.io/commento-frontend-intro/assignments/task2-vending/
+- [GitHub Pages에서 자판기 열기](https://cxo-ca.github.io/commento-frontend-intro/assignments/task2-vending/)
 
 ## 🧠 정리
 - 실무 UI를 가정한 레이아웃 구조 설계 경험

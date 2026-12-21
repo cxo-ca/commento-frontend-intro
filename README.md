@@ -7,10 +7,11 @@ HTML·CSS·JavaScript로 **화면 구성 → 이벤트와 상태 관리 → 입�
 | 과제 | 구현 범위 | 데모 · 코드 |
 |---|---|---|
 | 1주차 · 자기소개 | HTML/CSS/JS 분리, 소개 페이지, Pages 배포 | [데모](https://cxo-ca.github.io/commento-frontend-intro/) · [HTML](index.html) |
-| 2주차 · 자판기 UI | Grid/Flex 기반 상품·상태 패널 구성 | [데모](https://cxo-ca.github.io/commento-frontend-intro/assignments/task2-vending/) · [코드](assignments/task2-vending/) |
-| 3주차 · 알람 시계 | 배터리 감소·블랙아웃, 알람 최대 3개, 스누즈 | [데모](https://cxo-ca.github.io/commento-frontend-intro/assignments/task3-clock/) · [JS](assignments/task3-clock/main.js) |
-| 선택 과제 · 계산기 | 숫자 2개 사칙연산, 입력 검증, 0 나누기 처리 | [데모](https://cxo-ca.github.io/commento-frontend-intro/assignments/optional3-calculator/) · [JS](assignments/optional3-calculator/main.js) |
-| 4주차 · To Do List + 회원가입 | 일정 추가·삭제, 아이디 중복·비밀번호 규칙 확인 | [데모](https://cxo-ca.github.io/commento-frontend-intro/assignments/task4-final/) · [JS](assignments/task4-final/main.js) |
+| 2주차 · [자판기 UI](assignments/task2-vending/README.md) | 화면 너비 900px를 기준으로 상품 카드 3열·2열 전환 | [데모](https://cxo-ca.github.io/commento-frontend-intro/assignments/task2-vending/) · [코드](assignments/task2-vending/) |
+| 2주차 선택 · 레이아웃 비교 | 같은 영역을 Float·Flex·Grid로 배치 | [Float](https://cxo-ca.github.io/commento-frontend-intro/assignments/optional2/2-layout/float.html) · [Flex](https://cxo-ca.github.io/commento-frontend-intro/assignments/optional2/2-layout/flex.html) · [Grid](https://cxo-ca.github.io/commento-frontend-intro/assignments/optional2/2-layout/grid.html) |
+| 3주차 · [알람 시계](assignments/task3-clock/README.md) | 배터리 감소·블랙아웃, 알람 최대 3개, 스누즈 | [데모](https://cxo-ca.github.io/commento-frontend-intro/assignments/task3-clock/) · [JS](assignments/task3-clock/main.js) |
+| 3주차 선택 · [계산기](assignments/optional3-calculator/README.md) | 숫자 2개 사칙연산, 입력 검증, 0 나누기 처리 | [데모](https://cxo-ca.github.io/commento-frontend-intro/assignments/optional3-calculator/) · [JS](assignments/optional3-calculator/main.js) |
+| 4주차 · [To Do List + 회원가입](assignments/task4-final/README.md) | 일정 추가·삭제, 아이디 중복·비밀번호 규칙 확인 | [데모](https://cxo-ca.github.io/commento-frontend-intro/assignments/task4-final/) · [JS](assignments/task4-final/main.js) |
 
 **기술:** `HTML5` `CSS3` `JavaScript` `GitHub Pages`
 
@@ -28,8 +29,8 @@ HTML·CSS·JavaScript로 **화면 구성 → 이벤트와 상태 관리 → 입�
 
 ### 회원가입·일정: 입력 검증과 상태 관리
 
-- 사용자·일정을 배열로 관리하고 추가·삭제 후 목록을 갱신합니다.
-- 아이디 중복 확인에 300ms debounce를 적용했습니다.
+- 사용자와 일정을 각각 배열로 관리합니다. 사용자를 등록하거나 일정을 추가·삭제할 때 해당 목록을 갱신합니다.
+- 아이디 입력란의 최소 길이는 4자입니다. 입력을 멈추면 300ms 뒤 중복 여부를 표시하고, 제출할 때 다시 검사합니다.
 - 비밀번호는 8자 이상이며 영문·숫자·지정 특수문자(`!@#$%^&*`) 포함 여부를 확인합니다.
 - 일정 입력은 앞뒤 공백을 제거하고 빈 입력을 거절합니다.
 
@@ -43,7 +44,7 @@ HTML·CSS·JavaScript로 **화면 구성 → 이벤트와 상태 관리 → 입�
 
 ## 로컬에서 보기
 
-저장소를 내려받은 뒤 루트의 `index.html` 또는 각 과제 폴더의 `index.html`을 브라우저로 엽니다. 패키지 설치나 빌드 과정이 없습니다.
+저장소를 내려받은 뒤 루트나 과제 폴더의 `index.html`을 브라우저로 엽니다. [레이아웃 비교 폴더](assignments/optional2/2-layout/)에서는 `float.html`, `flex.html`, `grid.html`을 각각 열어 보세요. 패키지 설치나 빌드 과정이 없습니다.
 
 | 경로 | 내용 |
 |---|---|

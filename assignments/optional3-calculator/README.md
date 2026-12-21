@@ -21,6 +21,21 @@ JavaScript를 사용해 **이벤트 처리 및 계산 로직**을 구현했습�
 
 ---
 
+## 계산 예시
+
+[데모](https://cxo-ca.github.io/commento-frontend-intro/assignments/optional3-calculator/)나 [index.html](index.html)에서 아래 값을 입력하고 **계산**을 누릅니다. [main.js](main.js)의 `render` 함수가 계산 결과와 안내 문구를 따로 표시합니다.
+
+| A | 연산자 | B | 결과 | 안내 문구 |
+|---|---|---|---|---|
+| 12.5 | `+` | 3 | 15.5 | 계산 완료 |
+| -6 | `/` | 2 | -3 | 계산 완료 |
+| 5 | `/` | 0 | `-` | 0으로 나눌 수 없습니다. |
+| 빈칸 | `*` | 2 | `-` | 숫자 A/B를 올바르게 입력해주세요. |
+
+**초기화**를 누르면 두 입력란이 비워지고 연산자는 `+`, 결과는 `-`로 돌아갑니다.
+
+---
+
 ## 사용된 이벤트
 - **submit**
   - 계산 버튼 클릭 또는 Enter 입력 시 실행
@@ -71,12 +86,6 @@ optional3-calculator/
 
 ---
 
-## 링크
-https://cxo-ca.github.io/commento-frontend-intro/assignments/optional3-calculator/
-
----
-
-## 제한 사항 및 향후 개선 사항
+## 제한 사항
 - 누적 연산 및 수식 입력 기능은 미구현
-- 키보드 단축 입력은 지원하지 않음
-- 추후 JavaScript 로직 확장을 통해 기능 개선 가능
+- Enter로 계산을 실행할 수 있으며 연산자 선택용 키보드 단축키는 별도로 제공하지 않습니다.
